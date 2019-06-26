@@ -1,1 +1,1 @@
-Welcome to the dmvtcg3 wiki!
+You can find here all the information regarding git and githum
