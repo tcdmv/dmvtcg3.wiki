@@ -1,1 +1,0 @@
-The Code to pull is: git pull
